@@ -8,6 +8,8 @@ I am **Idan Zamir (Idan Zamir Halevy)**, a hands-on software architect and techn
 
 I turn complex requirements into maintainable systems — from technical strategy and design to production delivery, critical debugging and long-term operational reliability.
 
+**Explore:** [Engineering expertise](#engineering-expertise) · [Blockchain & digital assets](#blockchain-cryptocurrency--digital-assets) · [Technology stack](#technology-stack) · [Professional journey](#professional-journey) · [Education](#education-credentials--continuous-learning) · [עברית](#אודות--עידן-זמיר-הלוי)
+
 ## Engineering expertise
 
 ![Six engineering disciplines: Angular, blockchain, applied AI, security, backend and platform engineering](assets/domains.svg)
@@ -35,7 +37,7 @@ Distributed and modular services, REST APIs, WebSockets, asynchronous processing
 
 ## Technology stack
 
-![Technology radar: frontend, backend, data, platform, cloud and engineering foundations](assets/stack.svg)
+![Technology radar with brand logos: Angular, TypeScript, Python, Django, .NET, Node.js, PostgreSQL, MongoDB, Docker, Linux, Cloudflare, AWS, Google Cloud, Bitcoin, Ethereum and AI](assets/stack.svg)
 
 **Frontend:** Angular, TypeScript, JavaScript, Signals, PrimeNG, Angular Material, Tailwind CSS, HTML, CSS, Sass, Bootstrap, UI/UX.
 
